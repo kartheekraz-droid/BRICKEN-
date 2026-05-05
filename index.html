@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BRICKEN Prompt Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>BRICKEN</header>
+
+<div class="container">
+
+  <div class="box">
+    <h3>Enter Your Prompt</h3>
+
+    <textarea id="inputText" placeholder="Type your basic prompt..."></textarea>
+
+    <select id="mode" class="mode">
+      <option value="detailed">Detailed</option>
+      <option value="creative">Creative</option>
+      <option value="professional">Professional</option>
+      <option value="short">Short</option>
+      <option value="clear">Clear</option>
+    </select>
+
+    <button onclick="generatePrompt()">Generate Prompt</button>
+  </div>
+
+  <div class="box">
+    <h3> New Prompt</h3>
+    <div id="outputText" class="output"></div>
+
+    <button onclick="copyText()">Copy</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
